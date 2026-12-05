@@ -1,1 +1,1 @@
-### Hi there, welcome on my GitHub profile! 👋 🍕
+### Hi there, welcome to my GitHub profile! 👋
